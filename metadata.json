@@ -1,0 +1,6 @@
+{
+  "name": "Luruxe Perfume — Luxury Fragrance Boutique",
+  "description": "High-end luxury perfume and niche fragrance e-commerce boutique for Kurdistan Region and Iraq, featuring bespoke scent discovery, olfactory pyramids, and IQD Cash on Delivery checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
